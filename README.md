@@ -85,3 +85,18 @@ We would like to thank the following repositories for their great works:
 This project is licensed under the Apache-2.0 License.
 
 If you find this work useful, please cite our paper: -->
+
+## Citation
+
+If you use this code in your research, please cite our [CVPR 2025 paper](https://doi.org/10.1109/CVPR52734.2025.00971).
+
+```bibtex
+@inproceedings{zhou2025ldcvae,
+  title     = {{Robust Multimodal Survival Prediction with Conditional Latent Differentiation Variational AutoEncoder}},
+  author    = {Zhou, Junjie and Tang, Jiao and Zuo, Yingli and Wan, Peng and Zhang, Daoqiang and Shao, Wei},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year      = {2025},
+  pages     = {10384--10393},
+  doi       = {10.1109/CVPR52734.2025.00971}
+}
+```
